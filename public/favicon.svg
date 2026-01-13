@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Dumbbell -->
+  <circle cx="20" cy="50" r="12" fill="url(#grad)"/>
+  <circle cx="80" cy="50" r="12" fill="url(#grad)"/>
+  <rect x="28" y="45" width="44" height="10" rx="3" fill="url(#grad)"/>
+  <rect x="15" y="42" width="10" height="16" rx="2" fill="url(#grad)"/>
+  <rect x="75" y="42" width="10" height="16" rx="2" fill="url(#grad)"/>
+</svg>

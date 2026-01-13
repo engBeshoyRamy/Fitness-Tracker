@@ -1,0 +1,442 @@
+/* Responsive Design - Mobile First Approach */
+
+/* Base styles for mobile (320px and up) */
+/* Already defined in base styles */
+
+/* Small devices (phones, 640px and up) */
+@media (min-width: 640px) {
+    .container {
+        max-width: 640px;
+    }
+
+    h1 {
+        font-size: 2.75rem;
+    }
+
+    h2 {
+        font-size: 2.25rem;
+    }
+
+    h3 {
+        font-size: 1.875rem;
+    }
+
+    .sm\:text-sm {
+        font-size: 0.875rem;
+    }
+
+    .sm\:text-base {
+        font-size: 1rem;
+    }
+
+    .sm\:text-lg {
+        font-size: 1.125rem;
+    }
+
+    .sm\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sm\:flex-row {
+        flex-direction: row;
+    }
+
+    .sm\:gap-6 {
+        gap: 1.5rem;
+    }
+
+    .sm\:p-6 {
+        padding: 1.5rem;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .container {
+        max-width: 768px;
+    }
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2.5rem;
+    }
+
+    h3 {
+        font-size: 2rem;
+    }
+
+    .md\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .md\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .md\:flex-row {
+        flex-direction: row;
+    }
+
+    .md\:text-lg {
+        font-size: 1.125rem;
+    }
+
+    .md\:text-xl {
+        font-size: 1.25rem;
+    }
+
+    .md\:gap-8 {
+        gap: 2rem;
+    }
+
+    .md\:p-8 {
+        padding: 2rem;
+    }
+
+    /* Show/Hide on tablet */
+    .md\:block {
+        display: block;
+    }
+
+    .md\:hidden {
+        display: none;
+    }
+
+    .md\:flex {
+        display: flex;
+    }
+}
+
+/* Large devices (desktops, 1024px and up) */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1024px;
+    }
+
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 2.75rem;
+    }
+
+    h3 {
+        font-size: 2.25rem;
+    }
+
+    .lg\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .lg\:flex-row {
+        flex-direction: row;
+    }
+
+    .lg\:text-xl {
+        font-size: 1.25rem;
+    }
+
+    .lg\:text-2xl {
+        font-size: 1.5rem;
+    }
+
+    .lg\:gap-10 {
+        gap: 2.5rem;
+    }
+
+    .lg\:p-10 {
+        padding: 2.5rem;
+    }
+
+    /* Show/Hide on desktop */
+    .lg\:block {
+        display: block;
+    }
+
+    .lg\:hidden {
+        display: none;
+    }
+
+    .lg\:flex {
+        display: flex;
+    }
+}
+
+/* Extra large devices (large desktops, 1280px and up) */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+
+    .xl\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .xl\:grid-cols-5 {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .xl\:text-2xl {
+        font-size: 1.5rem;
+    }
+
+    .xl\:text-3xl {
+        font-size: 1.875rem;
+    }
+
+    .xl\:gap-12 {
+        gap: 3rem;
+    }
+
+    .xl\:p-12 {
+        padding: 3rem;
+    }
+}
+
+/* 2XL devices (1536px and up) */
+@media (min-width: 1536px) {
+    .container {
+        max-width: 1536px;
+    }
+
+    .\32xl\:grid-cols-6 {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .\32xl\:text-4xl {
+        font-size: 2.25rem;
+    }
+}
+
+/* Mobile-specific styles */
+@media (max-width: 639px) {
+
+    /* Stack elements vertically on mobile */
+    .mobile-stack {
+        flex-direction: column;
+    }
+
+    /* Full width on mobile */
+    .mobile-full {
+        width: 100%;
+    }
+
+    /* Hide on mobile */
+    .mobile-hide {
+        display: none;
+    }
+
+    /* Smaller padding on mobile */
+    .mobile-compact {
+        padding: 0.5rem;
+    }
+
+    /* Bottom navigation */
+    .bottom-nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+    }
+
+    /* Touch-friendly sizes */
+    .touch-target {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    /* Mobile modal */
+    .mobile-modal {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+    }
+}
+
+/* Tablet-specific styles */
+@media (min-width: 640px) and (max-width: 1023px) {
+    .tablet-only {
+        display: block;
+    }
+
+    /* Sidebar on tablet */
+    .tablet-sidebar {
+        width: 240px;
+    }
+}
+
+/* Desktop-specific styles */
+@media (min-width: 1024px) {
+
+    /* Desktop navigation */
+    .desktop-nav {
+        display: flex;
+    }
+
+    /* Desktop sidebar */
+    .desktop-sidebar {
+        width: 280px;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+    }
+
+    /* Desktop grid */
+    .desktop-grid {
+        display: grid;
+        grid-template-columns: 280px 1fr;
+    }
+
+    /* Hide mobile menu on desktop */
+    .mobile-menu {
+        display: none;
+    }
+}
+
+/* Landscape orientation */
+@media (orientation: landscape) and (max-height: 600px) {
+
+    /* Adjust for landscape mobile */
+    .landscape-adjust {
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    /* Reduce header height */
+    .header {
+        height: 48px;
+    }
+}
+
+/* Print styles */
+@media print {
+
+    /* Hide non-printable elements */
+    .no-print,
+    nav,
+    .navigation,
+    .sidebar,
+    .bottom-nav,
+    button {
+        display: none !important;
+    }
+
+    /* Optimize for print */
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+        color: black;
+        background: white;
+    }
+
+    /* Page breaks */
+    .page-break {
+        page-break-after: always;
+    }
+
+    .avoid-break {
+        page-break-inside: avoid;
+    }
+
+    /* Remove shadows and borders for print */
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    /* Show full URLs in print */
+    a[href]:after {
+        content: " (" attr(href) ")";
+    }
+}
+
+/* High DPI / Retina displays */
+@media (-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+
+    /* Optimize images for retina */
+    img {
+        image-rendering: -webkit-optimize-contrast;
+    }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Dark mode media query */
+@media (prefers-color-scheme: dark) {
+    :root:not(.light) {
+        color-scheme: dark;
+        --background: #1a1a1a;
+        --foreground: #ffffff;
+    }
+}
+
+/* Container queries (modern browsers) */
+@container (min-width: 400px) {
+    .container-sm {
+        font-size: 1rem;
+    }
+}
+
+@container (min-width: 700px) {
+    .container-lg {
+        font-size: 1.125rem;
+    }
+}
+
+/* Touch device detection */
+@media (hover: none) and (pointer: coarse) {
+
+    /* Increase tap targets for touch devices */
+    button,
+    a,
+    input[type="checkbox"],
+    input[type="radio"] {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    /* Remove hover effects on touch devices */
+    .hover-effect:hover {
+        transform: none;
+    }
+}
+
+/* Safe area insets for notched devices */
+@supports (padding: max(0px)) {
+    .safe-top {
+        padding-top: max(env(safe-area-inset-top), 1rem);
+    }
+
+    .safe-bottom {
+        padding-bottom: max(env(safe-area-inset-bottom), 1rem);
+    }
+
+    .safe-left {
+        padding-left: max(env(safe-area-inset-left), 1rem);
+    }
+
+    .safe-right {
+        padding-right: max(env(safe-area-inset-right), 1rem);
+    }
+}
